@@ -77,3 +77,5 @@ Report vulnerabilities as described in [SECURITY.md](SECURITY.md).
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<!-- Dummy test PR - do not merge -->
